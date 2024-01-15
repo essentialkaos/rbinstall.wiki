@@ -30,7 +30,7 @@ We do not make any changes to the code base while building binaries. If it canno
 
 <a href="#"><img src="https://gh.kaos.st/separator.svg"/></a>
 
-**I am using Fedora/Ubuntu/Debian... Can you provide packages for my system?**
+**I am using Fedora/Ubuntu/Debian... Can you provide binaries for my system?**
 
 Sorry, no. We are limited by the operating systems used in our infrastructure. However, you can create your own repository of binaries for your distros.
 
