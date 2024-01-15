@@ -24,6 +24,18 @@ All versions of base Ruby include a statically linked version of the OpenSSL lib
 
 <a href="#"><img src="https://gh.kaos.st/separator.svg"/></a>
 
+**There are no some versions. Did you forget to build them?**
+
+We do not make any changes to the code base while building binaries. If it cannot be built on the system with the latest versions of dependencies, we simply skip it. We can't and won't make changes to the code base to try to make it work.
+
+<a href="#"><img src="https://gh.kaos.st/separator.svg"/></a>
+
+**I am using Fedora/Ubuntu/Debian... Can you provide packages for my system?**
+
+Sorry, no. We are limited by the operating systems used in our infrastructure. However, you can create your own repository of binaries for your distros.
+
+<a href="#"><img src="https://gh.kaos.st/separator.svg"/></a>
+
 **I'm trying to install an old version of Ruby (<3.0) and I get an error when installing the bundler or it doesn't work properly. How can I fix it?**
 
 By default, `rbinstall` installs two versions of the bundler gem - the latest 1.x version and the latest available version. The new version of bundler doesn't support old versions of Ruby, so if you want to use one, you have to define a compatible version in the configuration file, or install it manually. 
