@@ -1,1 +1,1 @@
-Welcome to the rbinstall wiki!
+* [FAQ](https://kaos.sh/rbinstall/w/FAQ)
