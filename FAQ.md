@@ -8,7 +8,7 @@ We build all of them by ourselves. We use [`rbbuild`](https://kaos.sh/rbbuild) u
 
 It's up to you. We use these binaries extensively in our infrastructure and have made the repository publicly available as a contribution to the open source community.
 
-However, if you want, you can build your own binaries and create a repository. It's very easy. Use [`rbbuild`](https://kaos.sh/rbbuild) to build the binaries, then pack them into `tar.zst` and use the `rbinstall-gen` utility to build the repository index.
+However, if you want, you can build your own binaries and create your very own repository. It's very easy. Use [`rbbuild`](https://kaos.sh/rbbuild) to build the binaries, then pack them into `tar.zst` and use the `rbinstall-gen` utility to build the repository index.
 
 <a href="#"><img src="https://gh.kaos.st/separator.svg"/></a>
 
